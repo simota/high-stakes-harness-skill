@@ -1,30 +1,15 @@
 # run-discipline.md: the quality of the run itself
 
-**Owns:** the stance, the eight contract-lint conditions row 1.12 runs, the Decision Ledger, acceptance
+**Owns:** the eight contract-lint conditions row 1.12 runs, the Decision Ledger, acceptance
 provenance, and completion integrity.
 **Read when:** at P1, for §1's eight lint conditions (row 1.12) and §2's Decision Ledger, which binds from
 row 1.9 to P5; and at P5, for §5's classes (row 5.2) and §6's completion sweep (row 5.3). The two read triggers are task contexts, not measured instruction loads.
 
-Contents: §0 stance · §1 contract lint · §2 Decision Ledger (Q4-Q6) · §5 acceptance provenance (Q12-Q15) · §6
-completion integrity (Q16-Q19). Q1-Q3 were retired; Q7-Q11 now live on card rows 3.1, 3.7 and on N1, N3.
+Contents: §1 contract lint · §2 Decision Ledger (Q4-Q6) · §5 acceptance provenance (Q12-Q15) · §6
+completion integrity (Q16-Q19).
 
 While the high-stakes-harness machinery attempts to improve the artifact, these rules keep the *run* honest. A run that
 quietly lowered its bar, dropped a criterion, or shipped a stub can still emit a beautiful Fulfillment Report.
-
-## §0. Stance
-
-> Do not compromise the goal to make the run easier. Do not abandon a task because the part that is left
-> is the hard part. Do not forget, at cycle four, what finishing was supposed to mean.
-
-Where a rule and this disposition point the same way, follow the rule. Where the rules are silent, which on a
-long run is often, the disposition decides.
-
-It does not mean repeating a failing approach: `SKILL.md` §3's exit table makes a repeated identical failure a
-`BLOCK`, and the response is to stop and diagnose, then try a *different* approach. Thrash is giving up while
-looking busy. A plateau is not a stop either: row 3.11 re-opens the search with new bets, and only after its
-re-opens are spent is `diminishing-returns` with an honest residual gap finishing. Burning envelope past
-marginal value is not a virtue but the failure `budget-reached` exists to name. Grinding past a confirmation
-gate is not determination: the disposition raises effort, never permission (N8).
 
 ## §1. Contract lint, run at the end of P1, not after P2
 
@@ -132,6 +117,6 @@ user's call, not the run's, and N8 is why row 0.7's confirmation does not pre-au
 | Q16 | The artifact is part of done | Complete means the *artifact* is complete, not the plan for it, and done-ness is deliverable-relative: a design-only wish is done when the design is complete. Q16 never licenses work outside the contract; finishing is not widening. The markers of an incomplete artifact: in code, `TODO`/`FIXME`, a placeholder body, `not implemented`, a mock standing in for the real path, an elided "same for the others" presented as finished; in documents, `TBD` other than a W5 `TBD(owner)`/`UNKNOWN` marker carrying a Q17 residual row, `[fill in]`, an empty heading, a section whose body is a promise to write it. |
 | Q17 | Residuals are typed | Every leftover gets a row: what, why it is left, who or what finishes it, and where its marker lives. The binding is bidirectional: every marker left in a file has a row, and every row names its marker. An orphan marker and an orphan row are both incomplete reports. |
 | Q18 | Completion sweep before delivery | Scan the files the run actually touched for the Q16 markers; scope is the touched files, not the repository. Residue the run did not introduce is reported `pre-existing` and left alone. Account for every hit individually rather than in aggregate, and state zero as a *scanned* zero, with the command that scanned it, never asserted. Row 5.3 owns what the evidence must contain; this rule owns the sweep. |
-| Q19 | The bar does not move to meet the output | Read the descriptors in use from `rubric-frozen.md`, not from memory, at every cycle boundary (row 3.1) and again before the report is written. A descriptor that quietly changed wording between 1A.8 and P5 is the hardest self-deception to catch afterwards, and re-reading the frozen file is the only thing that catches it. N4 owns the prohibition and `SKILL.md` §6 owns the single legal path; this is a numbered rule here because the run-side duty is not a card row. |
+| Q19 | The bar does not move to meet the output | Read the descriptors in use from `rubric-frozen.md`, not from memory, at every cycle boundary (row 3.1) and again before the report is written. A descriptor that quietly changed wording between 1A.8 and P5 is the hardest self-deception to catch afterwards, and re-reading the frozen file is the only thing that catches it. Rows 3.1 and 5.1 carry the re-reads, N4 owns the prohibition and `SKILL.md` §6 owns the single legal path. |
 
 Effort allocation is `engine-map.md` §3's; the output-length envelope is a separate N6 field.

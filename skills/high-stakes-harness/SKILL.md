@@ -13,8 +13,8 @@ has a specific use: a performance target the domain path could not reach, a docu
 named reader, a design that is expensive to rebuild.
 
 Do not use it for reversible work, for work the domain skill finishes on its own, or because a request says
-"important" or "best". Row 0.5 recommends the cheaper path in those cases, and nothing is spent without your
-approval at row 0.7.
+"important" or "best". Row 0.5 recommends the cheaper path in those cases, and nothing is spent without the
+user's approval at row 0.7.
 
 On a hard problem, it does four things the domain skill alone does not:
 - It fixes the outcome before generating (row 1.2). Where the result is measurable, the metric, its baseline
@@ -24,10 +24,11 @@ On a hard problem, it does four things the domain skill alone does not:
   When scores stall or one dimension sticks, the tournament re-opens with new bets drawn from named sources
   (unexplored space, two near-misses combined, the stuck dimension's gap, open attacks, an inverted
   assumption) instead of exiting or re-tuning the same idea.
-- It prices the bold path to you (row 3.12). An option outside the run's contract or data boundary (new data,
-  new training, a new dependency) is listed with its price and put to you. None is taken without your approval.
+- It prices the bold path to the user (row 3.12). An option outside the run's contract or data boundary (new data,
+  new training, a new dependency) is listed with its price and put to the user. None is taken without
+  the user's approval.
 - It leaves the outcome question reachable (rows 5.5, 0.3). The ledger records how to check that the
-  deliverable worked in use, and you can answer it at any later invocation in that project.
+  deliverable worked in use, and the user can answer it at any later invocation in that project.
 
 REQUIRES: a writable filesystem and the ability to spawn an independent worker with its own context. The
 spawn tool's name, model names and every per-host command live in `reference/engine-map.md` and nowhere else;
@@ -262,7 +263,7 @@ Never:
   self-correction, nor does it replace independent acceptance checking. §3 owns the declared single-agent
   fallback.
 - N2 Never open a phase whose `ENTER` line is unmet: earlier errors left in context raise later error rates,
-  and model scale does not fix it [EV-12].
+  and a larger model does not fix it, though thinking mitigates it [EV-12].
 - N3 Never tick a card row without a path (§0.3). An empty cell is a truthful card.
 - N4 Never reword a frozen rubric descriptor, in a brief, a re-prompt or a score, so the artifact can reach 3.
   §6 is the only legal path. It produces R2, and whoever produced the output that failed may never open it.
@@ -357,7 +358,7 @@ Reference files below are basenames in `reference/`. *Evidenced* is §0 item 4's
 - P0 · ENTER: the request exists · READ: `high-stakes-harness-ledger.md`; `engine-map.md` §2a.
 - P1 · ENTER: 0.1-0.8 evidenced · READ: `crystallization-dialogue.md`; `run-discipline.md` §1-§2;
   `evaluator-roster.md` §1-§3; for class `document`, `doc-deliverables.md` §5.
-- P1A · ENTER: 1.1-1.12 evidenced · READ: `benchmark-anchoring.md`; `engine-map.md` §2b. The control and
+- P1A · ENTER: 1.1-1.12 evidenced · READ: `benchmark-anchoring.md`; `engine-map.md` §2b, §3-§4. The control and
   property checks test the selected comparison, not a global ceiling; `none-better-found` means none found in
   the reported search.
 - P2 · ENTER: 1A.1-1A.8 evidenced · READ: `evaluator-roster.md` §4, §6; `evaluator-loop.md` L4-L5. Order is
