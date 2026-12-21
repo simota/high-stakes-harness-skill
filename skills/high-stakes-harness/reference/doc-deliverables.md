@@ -41,7 +41,7 @@ A one-shot document is where W4-W6 matter most: there is no second version in wh
 
 | # | Rule | Discipline |
 |---|------|-----------|
-| W10 | Summary-first, layered | Every document opens with what the W1 reader needs in ~5 lines (the decision-relevant core), then layers detail progressively. Front-load conclusions; never make the reader excavate them. Tables for short enumerable facts; prose for reasoning; a diagram when structure beats words. |
+| W10 | Summary-first, layered | Every document opens with the decision-relevant core the W1 reader needs, then layers detail progressively. Front-load conclusions; never make the reader excavate them. Tables for short enumerable facts; prose for reasoning; a diagram when structure beats words. |
 | W11 | Scannability envelope | One idea per section; headings state findings ("Auth tokens expire too early"), not topics ("Token analysis"); section length matched to the reader's stake in it. A document nobody finishes delivers nothing regardless of its accuracy. |
 | W11b | No-padding calibration on every authoring spawn | A spawn that writes files without an explicit length instruction will over-produce, and the padding lands in filler sections, restated summaries, and boilerplate, which W10/W11 exist to prevent. Every document-authoring spawn carries: *"Match the length to what the task needs: cover the substance, but do not pad with filler sections, redundant summaries, or boilerplate."* For a multi-file package, state the envelope per file, because a set-level budget silently reallocates into whichever file gets written first. |
 
