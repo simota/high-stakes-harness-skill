@@ -6,9 +6,8 @@ names every spawn is authored in; and how roles are spread across engines.
 This is the only file in the skill where a host-specific name may appear. A host tool, binary, flag or
 model string anywhere else is a portability defect, and the claim "porting high-stakes-harness is an edit to one file" is
 false the moment one leaks.
-**Read when:** P0, for §2a, and P1A, for §2b. Those are the two `READ:` lines that name this file
-and the two loads `SKILL.md` §4's `READ:` lines make. §3 and §4 are consulted while writing a spawn at P2, P3, P3R and
-P4; that is the same file already open, not a third load.
+**Read when:** P0, for §2a, and P1A, for §2b, §3 and §4. §3 and §4 govern every spawn written from P1A
+to P4.
 
 Contents: §0 capability → tool · §1 why engine diversity is worth its cost · §2a spawn preflight
 (row 0.8) · §2b engine reachability preflight (row 1A.7) · §3 role names · §4 distributing the roles

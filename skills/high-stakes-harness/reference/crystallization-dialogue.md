@@ -2,7 +2,7 @@
 
 **Owns:** question craft, answer processing, the Assumption Ledger, checkpoint presentation, and
 engagement calibration. How to ask, never what to ask: every question P1 must land is a card row
-(1.1-1.7), and the card owns them. Rule numbers D1, D11 and D14 were retired; the gaps are intentional.
+(1.1-1.7), and the card owns them.
 **Read when:** P1, in full, at its `READ:` line.
 
 A one-shot artifact built on a misheard intent is the most expensive failure available here: every downstream
@@ -28,7 +28,7 @@ arrive only under D3 and D5.
 
 | # | Rule | Discipline |
 |---|------|-----------|
-| D6 | Paraphrase-back before persist | Before writing any user decision into `contract.md`, reflect it back in one or two lines in *different words* than the user used; echoing verbatim tests nothing. Persist on the confirmed paraphrase. A2 governs what may persist: a minimal permitted quote, or an explicitly user-approved redaction/summary. Mark the form; an unapproved paraphrase is not elicitation evidence. |
+| D6 | Paraphrase-back before persist | Before writing any user decision into `contract.md`, reflect it back briefly in *different words* than the user used; echoing verbatim tests nothing. Persist on the confirmed paraphrase. A2 governs what may persist: a minimal permitted quote, or an explicitly user-approved redaction/summary. Mark the form; an unapproved paraphrase is not elicitation evidence. |
 | D7 | One follow-up, then park | A low-information answer ("sounds fine", "whatever works") gets exactly one concretizing follow-up in D2 or D3 form. A point that circles two rounds with no new information gets named as circling, and the user is offered the same two ways out. Either way, do not badger: lock the leading option, or record it as an `ASSUME-n` row (D9) and move on. |
 | D8 | Contradiction surfacing | When a new answer conflicts with an earlier persisted decision, surface it immediately ("this changes the non-goal you gave earlier from X to Y — intentional?"). Never silently overwrite; never silently keep the old one. The resolution is itself a persisted decision: it replaces the old value in `contract.md` in D6's form, noting the superseded value. |
 
@@ -67,7 +67,7 @@ this rule is its schema and lifecycle.
 
 | # | Rule | Discipline |
 |---|------|-----------|
-| D10 | Envelope + delta-only | A checkpoint fits about fifteen lines. On iteration, present the delta, never re-dump the artifact; the full state lives in the draft the user can open. An unreadable checkpoint produces a rubber-stamp confirm, which is worse than no checkpoint, because it looks like consent. |
+| D10 | Envelope + delta-only | Keep a checkpoint short enough that the user reads all of it before confirming. On iteration, present the delta, never re-dump the artifact; the full state lives in the draft the user can open. An unreadable checkpoint produces a rubber-stamp confirm, which is worse than no checkpoint, because it looks like consent. |
 | D12 | Orientation line | Every checkpoint opens with one line of state: current phase · decisions locked (count) · open assumptions (count). The user steering a long dialogue must never have to ask "where are we?". |
 
 ## 5. Engagement calibration (D13, D15)
